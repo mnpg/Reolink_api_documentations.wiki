@@ -1,5 +1,5 @@
 # Easter Egg dans la Reolink E1-Zoom : le mode Patrol
-(Format PDF - version EN- : [Easter Egg in the Reolink E1-Zoom_EN.pdf|attachment](https://community.jeedom.com/uploads/short-url/8NADblRY94e3GaMDHW87J5CMcJX.pdf) (51,9 Ko))
+(Format PDF - version EN- : [Easter Egg in the Reolink E1-Zoom_EN.pdf](https://community.jeedom.com/uploads/short-url/8NADblRY94e3GaMDHW87J5CMcJX.pdf) (51,9 Ko))
 
 Récemment possesseur d\'une nouvelle caméra Reolink : E1-Zoom, j'ai découvert en grattant un peu les fonctions utilisables sur cette caméra que celle-ci possède une fonctionnalité cachée : 
 ### le mode Patrol.
