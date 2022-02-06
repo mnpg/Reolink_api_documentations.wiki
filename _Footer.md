@@ -8,7 +8,8 @@ je vous propose par le biais de ce tutoriel comment l'activer, la paramétrer et
 
 Bonne lecture
 
-
+***
+**MAJ Fev.2022** : Fonctionne aussi avec les cameras E1-Outdoor
 ***
 
 
